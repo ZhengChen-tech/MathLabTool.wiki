@@ -1,3 +1,3 @@
 Welcome to the MathLabTool API Reference!
-* mlt_page_console_log: print log in MathLabTool's console.
-* mlt_draw_graph: draw graph in MathLabTool.
+* **mlt_page_console_log:** print log in MathLabTool's console.
+* **mlt_draw_graph:** draw graph in MathLabTool.
