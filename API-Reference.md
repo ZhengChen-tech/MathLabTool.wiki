@@ -6,4 +6,5 @@ Welcome to the MathLabTool API Reference!
 ****title:**** title.  
 ****width:**** width.  
 ****height:**** height.  
-****graph_data:**** array or object.
+****graph_data:**** array or object.  
+ex: mlt_draw_graph('graph', 'test', 500, 400, [2, 5, 17, 10, 4]);
