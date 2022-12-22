@@ -8,7 +8,7 @@ Welcome to the MathLabTool API Reference!
 ****width:**** width.  
 ****height:**** height.  
 ****graph_data:**** object.  
-*****ex:***** {
+***ex:*** var data = {
 	scale_max: 20,
 	scale_min: 0,
 	scale_num: 10,
@@ -22,5 +22,5 @@ Welcome to the MathLabTool API Reference!
 			data: [12, 15, 7, 1, 14]
 		}
 	]
-}
-***ex:*** mlt_draw_graph('graph', 'test', 500, 400, ...);  
+}  
+mlt_draw_graph('graph', 'test', 500, 400, data);  
