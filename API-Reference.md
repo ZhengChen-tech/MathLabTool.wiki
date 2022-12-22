@@ -22,5 +22,5 @@ Welcome to the MathLabTool API Reference!
 			data: [12, 15, 7, 1, 14]
 		}
 	]
-}  
+};  
 mlt_draw_graph('graph', 'test', 500, 400, data);  
