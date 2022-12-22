@@ -7,5 +7,20 @@ Welcome to the MathLabTool API Reference!
 ****title:**** title.  
 ****width:**** width.  
 ****height:**** height.  
-****graph_data:**** array or object.  
-***ex:*** mlt_draw_graph('graph', 'test', 500, 400, [2, 5, 17, 10, 4]);  
+****graph_data:**** object.  
+*****ex:***** {
+	scale_max: 20,
+	scale_min: 0,
+	scale_num: 10,
+	data: [
+		{
+			color: 'red',
+			data: [2, 5, 17, 10, 4]
+		},
+		{
+			color: 'blue',
+			data: [12, 15, 7, 1, 14]
+		}
+	]
+}
+***ex:*** mlt_draw_graph('graph', 'test', 500, 400, ...);  
