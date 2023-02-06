@@ -52,34 +52,34 @@ var data_line = {
 
 mlt_draw_graph('graph', 'test1', 500, 400, data_line);
 ```  
-* **mlt_m_set_zero:** 矩阵清零。  
+* **mlt_m_set_zero:** Matrix clearing.  
 ***param:***  
-****matrix:**** 需要清零的矩阵，数组类型。  
+****matrix:**** Matrix, array type to be zeroed out.  
 ***ex:***
 ```
 var m = mlt_m_set_zero([[1, 2], [5, 12]]);
 mlt_page_console_log(m, '\n');
 ```  
-* **mlt_m_trans:** 矩阵转置。  
+* **mlt_m_trans:** The matrix transpose.  
 ***param:***  
-****matrix:**** 需要转置的矩阵，数组类型。  
+****matrix:**** Matrices that need to be transposed, array types.  
 ***ex:***
 ```
 var m = mlt_m_trans([[1, 2, 3], [5, 12, 10]]);
 mlt_page_console_log(m, '\n');
 ```  
-* **mlt_m_dot:** 矩阵乘法。  
+* **mlt_m_dot:** Matrix multiplication.  
 ***param:***  
-****matrix1:**** 矩阵乘数，数组类型。  
-****matrix2:**** 矩阵被乘数，数组类型。  
+****matrix1:**** Matrix multiplier, array type.  
+****matrix2:**** Matrix multiplier, array type.  
 ***ex:***
 ```
 var m = mlt_m_dot([[1, 2, 3], [5, 12, 10]], [[1, 5], [2, 12], [3, 10]]);
 mlt_page_console_log(m, '\n');
 ```  
-* **mlt_m_inv_gauss:** 逆矩阵。  
+* **mlt_m_inv_gauss:** The inverse matrix.  
 ***param:***  
-****matrix:**** 需要求逆的矩阵，数组类型。  
+****matrix:**** Matrix, array type that needs to be inverted.  
 ***ex:***
 ```
 var m = mlt_m_inv_gauss([[1, 3], [2, 7]]);
