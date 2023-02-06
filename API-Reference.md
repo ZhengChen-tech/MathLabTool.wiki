@@ -3,6 +3,7 @@ Welcome to the MathLabTool API Reference!
 ***ex:***
 ```
 mlt_page_console_log('Hi Code!' + '\n');
+mlt_page_console_log('Hi Code!', '\n');
 ```  
 * **mlt_draw_graph:** draw graph in MathLabTool.  
 ***param:***  
