@@ -101,3 +101,38 @@ mlt_page_console_log(m, '\n');
 var m = mlt_m_inv_gauss([[1, 3], [2, 7]]);
 mlt_page_console_log(m, '\n');
 ```  
+* **mlt_m_set_one:** The identity matrix.  
+***param:***  
+****matrix:**** It needs to be set to the identity matrix, array type.  
+***ex:***
+```
+var m = mlt_m_set_one([[1, 2], [5, 12]]);
+mlt_page_console_log(m, '\n');
+```  
+* **mlt_get_norm_dist_box_muller:** Generate normally distributed data (box-muller).  
+***param:***  
+****num:**** Number of samples.  
+****avg:**** Average value.  
+****sr:**** Standard deviation.  
+***ex:***
+```
+var nd = mlt_get_norm_dist_box_muller(500, 50, 20);
+mlt_page_console_log(nd, '\n');
+```  
+* **mlt_get_average:** Generate an average value.  
+***param:***  
+****data:**** Data to be computed, array type.  
+***ex:***
+```
+var avg = mlt_get_average([1, 2, 3, 4]);
+mlt_page_console_log(avg, '\n');
+```  
+* **mlt_get_var_sr:** Generate the variance and the standard deviation.  
+***param:***  
+****data:**** Data to be computed, array type.  
+****avg:**** Average value of data.  
+***ex:***
+```
+var var_sr = mlt_get_var_sr([1, 2, 3, 4], 2.5);
+mlt_page_console_log(var_sr, '\n');
+```  
