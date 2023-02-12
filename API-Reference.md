@@ -140,13 +140,13 @@ mlt_page_console_log(m, '\n');
 var nd = mlt_get_norm_dist_box_muller(500, 50, 20);
 mlt_page_console_log(nd, '\n');
 ```  
-* **mlt_get_average:** Generate an average value.  
+* **mlt_get_average_sum_max_min:** Generate average, quantity, maximum and minimum values.  
 ***param:***  
 ****data:**** Data to be computed, array type.  
 ***ex:***
 ```
-var avg = mlt_get_average([1, 2, 3, 4]);
-mlt_page_console_log(avg, '\n');
+var ret = mlt_get_average_sum_max_min([1, 2, 3, 4]);
+mlt_page_console_log(ret, '\n');
 ```  
 * **mlt_get_var_sr:** Generate the variance and the standard deviation.  
 ***param:***  
