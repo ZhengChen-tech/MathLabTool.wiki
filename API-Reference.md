@@ -22,7 +22,7 @@ mlt_page_console_log(csv_ret, '\n');
 ```  
 * **mlt_draw_graph:** draw graph in MathLabTool.  
 ***param:***  
-****graph_type:**** 'graph': line chart, 'graph_radar': radar chart.  
+****graph_type:**** 'graph': line chart, 'graph_radar': radar chart, 'graph_histogram': histogram.  
 ****title:**** title.  
 ****width:**** width.  
 ****height:**** height.  
@@ -67,6 +67,27 @@ var data_line = {
 };
 
 mlt_draw_graph('graph', 'test1', 500, 400, data_line);
+
+var data_histogram = {
+	scale_max_y: 10,
+	scale_min_y: 0,
+	scale_num_y: 10,
+	scale_max_x: 90,
+	scale_min_x: -10,
+	scale_num_x: 10,
+	data: [
+		{
+			color: 'blue',
+			avg: 20,
+			min: 8,
+			max: 77,
+			width: 10,
+			data: [11, 22, 12, 55, 14, 17, 15, 8, 77, 20]
+		}
+	]
+};
+
+mlt_draw_graph('graph_histogram', 'test2', 500, 400, data_histogram);
 ```  
 * **mlt_m_set_zero:** Matrix clearing.  
 ***param:***  
@@ -135,4 +156,16 @@ mlt_page_console_log(avg, '\n');
 ```
 var var_sr = mlt_get_var_sr([1, 2, 3, 4], 2.5);
 mlt_page_console_log(var_sr, '\n');
+```  
+* **mlt_kalman_filter:** Kalman filtering.  
+***param:***  
+****data:**** Collect data, array type.  
+****Q:**** Q。  
+****R:**** R。  
+****init_P:**** Initialize the P value.  
+****init_predict_data:**** Initialize the predicted value.  
+***ex:***
+```
+var kf = mlt_kalman_filter([1, 2, 5, 6], 0.05, 0.08, 0, 0);
+mlt_page_console_log(kf, '\n');
 ```  
