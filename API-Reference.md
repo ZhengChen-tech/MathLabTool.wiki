@@ -169,3 +169,13 @@ mlt_page_console_log(var_sr, '\n');
 var kf = mlt_kalman_filter([1, 2, 5, 6], 0.05, 0.08, 0, 0);
 mlt_page_console_log(kf, '\n');
 ```  
+* **mlt_calc_formula:** Calculate a custom formula.  
+***param:***  
+****formula:**** Custom formula.  
+****i_var:**** Argument, array type.  
+****i_var_val:**** Argument value, array type.  
+***ex:***
+```
+var formula = "2 * x + (4 + x / 3 + (6 - 2 * 10 / 5) - 19) + 6 / x";
+mlt_page_console_log(mlt_calc_formula(formula, ['x'], ['12']), '\n');
+```  
