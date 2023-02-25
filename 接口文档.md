@@ -89,6 +89,10 @@ var data_histogram = {
 
 mlt_draw_graph('graph_histogram', 'test2', 500, 400, data_histogram);
 
+var formula_func = function (x){
+        var res = 2 * x * x;
+	return res;
+};
 var data_formula = {
 	scale_max_y: 20,
 	scale_min_y: 0,
@@ -100,6 +104,11 @@ var data_formula = {
 		{
 			color: 'blue',
 			formula: "x * x",
+			i_var: ['x']
+		},
+		{
+			color: 'red',
+			formula_code: formula_func,
 			i_var: ['x']
 		}
 	]
