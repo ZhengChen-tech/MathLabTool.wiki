@@ -8,3 +8,4 @@ Welcome to the MathLabTool Help Manual!
 * **Language:** Hover over the language menu, the submenu can switch tool language.  
 
 ![image](https://user-images.githubusercontent.com/22672505/215718181-adf9ede5-54a6-4389-a304-312ac1b1b14d.png)
+* **3D image operation:** Rotation: hold down the left mouse button and drag the mouse; Zoom: Mouse wheel or keyboard +, - keys.  
