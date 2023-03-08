@@ -22,7 +22,7 @@ mlt_page_console_log(csv_ret, '\n');
 ```  
 * **mlt_draw_graph:** draw graph in MathLabTool.  
 ***param:***  
-****graph_type:**** 'graph': line chart, 'graph_radar': radar chart, 'graph_histogram': histogram, 'graph_formula': Draw a custom formula image.  
+****graph_type:**** 'graph': line chart, 'graph_radar': radar chart, 'graph_histogram': histogram, 'graph_formula': Draw a custom formula image, 'custom': Draw custom graphics (circle, line segment).  
 ****title:**** title.  
 ****width:**** width.  
 ****height:**** height.  
@@ -115,6 +115,25 @@ var data_formula = {
 };
 
 mlt_draw_graph('graph_formula', 'test6', 500, 400, data_formula);
+
+var data_custom = {
+	scale_step_px: 30,
+	grid: 0,
+	data: [
+		{
+			shape: 1,
+			color: 'red',
+			data: [[1, 2, 3, 0]]
+		},
+		{
+			shape: 2,
+			color: 'blue',
+			data: [[1, 2, -1, 2], [1, 2, 1, -2], [-1, 2, -1, -2], [1, -2, -1, -2]]
+		}
+	]
+};
+
+mlt_draw_graph('custom', 'test1', 600, 500, data_custom);
 ```  
 * **mlt_m_set_zero:** Matrix clearing.  
 ***param:***  
