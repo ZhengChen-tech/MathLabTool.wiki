@@ -1,3 +1,4 @@
+[Contents](https://github.com/xxyjskx1987/MathLabTool/wiki/API-Reference)
 * **mlt_page_console_log:** print log in MathLabTool's console.  
 ***ex:***
 ```
