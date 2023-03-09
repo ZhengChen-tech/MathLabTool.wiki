@@ -1,0 +1,1 @@
+[Help Manual](https://github.com/xxyjskx1987/MathLabTool/wiki/Help-Manual)
