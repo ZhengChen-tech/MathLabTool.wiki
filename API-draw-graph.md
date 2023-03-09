@@ -113,3 +113,32 @@ var data_custom = {
 
 mlt_draw_graph('custom', 'test1', 600, 500, data_custom);
 ```  
+* **mlt_draw_graph_dim3:** draw three-dimensional graph in MathLabTool.  
+***param:***  
+****graph_type:**** 'graph': line chart.  
+****title:**** title.  
+****width:**** width.  
+****height:**** height.  
+****graph_data:**** object.  
+***ex:***
+```
+var data_line_3d = {
+	scale_max_x: 20,
+	scale_min_x: 0,
+	scale_num_x: 5,
+	scale_max_y: 20,
+	scale_min_y: 0,
+	scale_num_y: 5,
+	scale_max_z: 20,
+	scale_min_z: 0,
+	scale_num_z: 5,
+	data: [
+		{
+			color: 'yellow',
+			data: [[1, 2, 3], [6, 19, 1], [4, 5, 20], [11, 5, 16], [18, 12, 13]]
+		}
+	]
+};
+
+mlt_draw_graph_dim3('graph', 'test6', 500, 400, data_line_3d);
+```  
