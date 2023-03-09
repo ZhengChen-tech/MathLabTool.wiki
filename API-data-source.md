@@ -13,3 +13,26 @@ var csv_ret = csv2array("D:/test.csv", {
 });
 mlt_page_console_log(csv_ret, '\n');
 ```  
+* **mlt_serial_list:** Serial port list.  
+***ex:***
+```
+mlt_serial_list();
+```  
+* **mlt_serial_open:** Open the serial port.  
+***param:***  
+****path:**** Serial port name.  
+****baudRate:**** Baud rate.  
+***ex:***
+```
+mlt_serial_open('COM15', 115200);
+```  
+* **mlt_serial_write:** Write data to the serial port.  
+***param:***  
+****data:**** Written data.  
+***ex:***
+```
+setTimeout(function() {
+	mlt_serial_write('ddddd;');
+	mlt_serial_write('ffff;');
+}, 500);
+```  
