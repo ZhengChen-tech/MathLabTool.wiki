@@ -4,6 +4,6 @@
 ****data:**** A paragraph of text.  
 ***ex:***
 ```
-var ret= mlt_auto_code("How are you.");
+var ret = mlt_auto_code("How are you.");
 mlt_page_console_log(ret, '\n');
 ```  
