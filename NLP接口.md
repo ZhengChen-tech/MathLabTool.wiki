@@ -7,3 +7,18 @@
 var ret = mlt_auto_code("你好。");
 mlt_page_console_log(ret, '\n');
 ```  
+* **mlt_AI_NLP_chat:** 打开对话框，提供回调获取文本，返回回复文本。  
+***param:***  
+****msg:**** 获取对话框文本。  
+****file_dir:**** 默认文件存储路径。  
+***return:*** 返回对话框回复。  
+***ex:***
+```
+mlt_AI_NLP_chat(function (msg, file_dir) {
+    mlt_page_console_log('file_dir:', file_dir, '\n');
+    mlt_page_console_log('get_msg:', msg, '\n');
+    var ret_msg = msg;
+    mlt_page_console_log('ret_msg:', ret_msg, '\n');
+    return ret_msg;
+});
+```  
